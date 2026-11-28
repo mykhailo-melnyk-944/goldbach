@@ -1,0 +1,35 @@
+=== k=34 d=340
+explicit K=34 D=340 n=17179869524
+search_a_le_D odd_primes=67 candidate_pairs=2054 small_member_composite=1231 big_member_proved_composite=823 unresolved=0
+conditionB odd_primes_below_D=67 n_minus_pi_proved_composite=67
+witness a1=347 p=2161 q=17179867363 q_bits=34
+certificate written to data/thm/pratt_2p34_plus_340.txt (1 lines)
+real	0m0.241s
+=== k=44 d=586
+explicit K=44 D=586 n=17592186045002
+search_a_le_D odd_primes=105 candidate_pairs=4994 small_member_composite=3231 big_member_proved_composite=1763 unresolved=0
+conditionB odd_primes_below_D=105 n_minus_pi_proved_composite=105
+witness a1=587 p=1789 q=17592186043213 q_bits=44
+certificate written to data/thm/pratt_2p44_plus_586.txt (2 lines)
+real	0m0.292s
+=== k=59 d=998
+explicit K=59 D=998 n=576460752303424486
+search_a_le_D odd_primes=167 candidate_pairs=12924 small_member_composite=8580 big_member_proved_composite=4344 unresolved=0
+conditionB odd_primes_below_D=167 n_minus_pi_proved_composite=167
+witness a1=1009 p=2609 q=576460752303421877 q_bits=59
+certificate written to data/thm/pratt_2p59_plus_998.txt (2 lines)
+real	0m0.367s
+=== k=80 d=2230
+explicit K=80 D=2230 n=1208925819614629174708406
+search_a_le_D odd_primes=330 candidate_pairs=36388 small_member_composite=25545 big_member_proved_composite=10843 unresolved=0
+conditionB odd_primes_below_D=330 n_minus_pi_proved_composite=330
+witness a1=2237 p=5569 q=1208925819614629174702837 q_bits=80
+certificate written to data/thm/pratt_2p80_plus_2230.txt (4 lines)
+real	0m0.098s
+=== k=92 d=3010
+explicit K=92 D=3010 n=4951760157141521099596499906
+search_a_le_D odd_primes=430 candidate_pairs=56332 small_member_composite=40180 big_member_proved_composite=16152 unresolved=0
+conditionB odd_primes_below_D=430 n_minus_pi_proved_composite=430
+witness a1=3011 p=3373 q=4951760157141521099596496533 q_bits=92
+certificate written to data/thm/pratt_2p92_plus_3010.txt (2 lines)
+real	0m0.135s

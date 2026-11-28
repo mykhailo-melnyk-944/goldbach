@@ -1,0 +1,12 @@
+record 10 3
+record 12 5
+record 38 7
+record 302 19
+record 556 47
+record 2618 59
+record 2642 83
+record 16502 127
+record 786638 211
+exceptions: 12
+smallpair N=3000000 exceptions=1 thmA_violations=0 no_vertex=0 astar_gt_a=0
+max_vertexA=12203 at_n=503222 max_vertexA_n_gt_648444=7681 max_P=601 at_n=1077422 max_astar=211

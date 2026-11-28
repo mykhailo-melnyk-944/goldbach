@@ -1,0 +1,121 @@
+family D=6 K0=5 L=4 KMAX=200
+pi=3 N=35=5*7  l=5 ord=4
+pi=5 N=33=3*11  l=3 ord=2
+divisors used: 5(ord 4) 3(ord 2)
+lcm_of_orders=4 given_L=4 all_pi_have_divisor=1
+least_possible_L=4 (searched up to 10^7; 0 = none)
+k=5 divisibility=1 proved_composite=1
+k=9 divisibility=1 proved_composite=1
+k=13 divisibility=1 proved_composite=1
+k=17 divisibility=1 proved_composite=1
+k=21 divisibility=1 proved_composite=1
+k=25 divisibility=1 proved_composite=1
+k=29 divisibility=1 proved_composite=1
+k=33 divisibility=1 proved_composite=1
+k=37 divisibility=1 proved_composite=1
+k=41 divisibility=1 proved_composite=1
+k=45 divisibility=1 proved_composite=1
+k=49 divisibility=1 proved_composite=1
+k=53 divisibility=1 proved_composite=1
+k=57 divisibility=1 proved_composite=1
+k=61 divisibility=1 proved_composite=1
+k=65 divisibility=1 proved_composite=1
+k=69 divisibility=1 proved_composite=1
+k=73 divisibility=1 proved_composite=1
+k=77 divisibility=1 proved_composite=1
+k=81 divisibility=1 proved_composite=1
+k=85 divisibility=1 proved_composite=1
+k=89 divisibility=1 proved_composite=1
+k=93 divisibility=1 proved_composite=1
+k=97 divisibility=1 proved_composite=1
+k=101 divisibility=1 proved_composite=1
+k=105 divisibility=1 proved_composite=1
+k=109 divisibility=1 proved_composite=1
+k=113 divisibility=1 proved_composite=1
+k=117 divisibility=1 proved_composite=1
+k=121 divisibility=1 proved_composite=1
+k=125 divisibility=1 proved_composite=1
+k=129 divisibility=1 proved_composite=1
+k=133 divisibility=1 proved_composite=1
+k=137 divisibility=1 proved_composite=1
+k=141 divisibility=1 proved_composite=1
+k=145 divisibility=1 proved_composite=1
+k=149 divisibility=1 proved_composite=1
+k=153 divisibility=1 proved_composite=1
+k=157 divisibility=1 proved_composite=1
+k=161 divisibility=1 proved_composite=1
+k=165 divisibility=1 proved_composite=1
+k=169 divisibility=1 proved_composite=1
+k=173 divisibility=1 proved_composite=1
+k=177 divisibility=1 proved_composite=1
+k=181 divisibility=1 proved_composite=1
+k=185 divisibility=1 proved_composite=1
+k=189 divisibility=1 proved_composite=1
+k=193 divisibility=1 proved_composite=1
+k=197 divisibility=1 proved_composite=1
+family_summary D=6 values_of_k=49 failures=0
+family D=44 K0=9 L=72 KMAX=600
+pi=3 N=553=7*79  l=7 ord=3
+pi=5 N=551=19*29  l=19 ord=18
+pi=7 N=549=3*61  l=3 ord=2
+pi=11 N=545=5*109  l=5 ord=4
+pi=13 N=543=3*181  l=3 ord=2
+pi=17 N=539=7*11  l=7 ord=3
+pi=19 N=537=3*179  l=3 ord=2
+pi=23 N=533=13*41  l=13 ord=12
+pi=29 N=527=17*31  l=17 ord=8
+pi=31 N=525=3*5*7  l=3 ord=2
+pi=37 N=519=3*173  l=3 ord=2
+pi=41 N=515=5*103  l=5 ord=4
+pi=43 N=513=3*19  l=3 ord=2
+divisors used: 7(ord 3) 19(ord 18) 3(ord 2) 5(ord 4) 13(ord 12) 17(ord 8)
+lcm_of_orders=72 given_L=72 all_pi_have_divisor=1
+least_possible_L=72 (searched up to 10^7; 0 = none)
+k=9 divisibility=1 proved_composite=1
+k=81 divisibility=1 proved_composite=1
+k=153 divisibility=1 proved_composite=1
+k=225 divisibility=1 proved_composite=1
+k=297 divisibility=1 proved_composite=1
+k=369 divisibility=1 proved_composite=1
+k=441 divisibility=1 proved_composite=1
+k=513 divisibility=1 proved_composite=1
+k=585 divisibility=1 proved_composite=1
+family_summary D=44 values_of_k=9 failures=0
+family D=118 K0=14 L=780 KMAX=2400
+pi=3 N=16499=7*2357  l=7 ord=3
+pi=5 N=16497=3*13*47  l=3 ord=2
+pi=7 N=16495=5*3299  l=5 ord=4
+pi=11 N=16491=3*23*239  l=3 ord=2
+pi=13 N=16489=11*1499  l=11 ord=10
+pi=17 N=16485=3*5*7*157  l=3 ord=2
+pi=19 N=16483=53*311  l=53 ord=52
+pi=23 N=16479=3*1831  l=3 ord=2
+pi=29 N=16473=3*17*19  l=3 ord=2
+pi=31 N=16471=7*13*181  l=7 ord=3
+pi=37 N=16465=5*37*89  l=5 ord=4
+pi=41 N=16461=3*31*59  l=3 ord=2
+pi=43 N=16459=109*151  l=151 ord=15
+pi=47 N=16455=3*5*1097  l=3 ord=2
+pi=53 N=16449=3*5483  l=3 ord=2
+pi=59 N=16443=3*7*29  l=3 ord=2
+pi=61 N=16441=41*401  l=41 ord=20
+pi=67 N=16435=5*19*173  l=5 ord=4
+pi=71 N=16431=3*5477  l=3 ord=2
+pi=73 N=16429=7*2347  l=7 ord=3
+pi=79 N=16423=11*1493  l=11 ord=10
+pi=83 N=16419=3*13*421  l=3 ord=2
+pi=89 N=16413=3*5471  l=3 ord=2
+pi=97 N=16405=5*17*193  l=5 ord=4
+pi=101 N=16401=3*7*11*71  l=3 ord=2
+pi=103 N=16399=23*31  l=31 ord=5
+pi=107 N=16395=3*5*1093  l=3 ord=2
+pi=109 N=16393=13*97  l=13 ord=12
+pi=113 N=16389=3*607  l=3 ord=2
+divisors used: 7(ord 3) 3(ord 2) 5(ord 4) 11(ord 10) 53(ord 52) 151(ord 15) 41(ord 20) 31(ord 5) 13(ord 12)
+lcm_of_orders=780 given_L=780 all_pi_have_divisor=1
+least_possible_L=780 (searched up to 10^7; 0 = none)
+k=14 divisibility=1 proved_composite=1
+k=794 divisibility=1 proved_composite=1
+k=1574 divisibility=1 proved_composite=1
+k=2354 divisibility=1 proved_composite=1
+family_summary D=118 values_of_k=4 failures=0

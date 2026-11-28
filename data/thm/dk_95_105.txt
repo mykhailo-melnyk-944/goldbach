@@ -1,0 +1,11 @@
+dk k=95 D=1778 dmax=19000 primes_in_window=279 admissible_d=81 check_pi=274 proved_composite=274
+dk k=96 D=1878 dmax=19200 primes_in_window=313 admissible_d=84 check_pi=287 proved_composite=287
+dk k=97 D=2324 dmax=19400 primes_in_window=268 admissible_d=136 check_pi=343 proved_composite=343
+dk k=98 D=2812 dmax=19600 primes_in_window=278 admissible_d=120 check_pi=408 proved_composite=408
+dk k=99 D=2094 dmax=19800 primes_in_window=295 admissible_d=218 check_pi=315 proved_composite=315
+dk k=100 D=1042 dmax=20000 primes_in_window=280 admissible_d=186 check_pi=174 proved_composite=174
+dk k=101 D=1554 dmax=20200 primes_in_window=301 admissible_d=104 check_pi=244 proved_composite=244
+dk k=102 D=2070 dmax=20400 primes_in_window=295 admissible_d=193 check_pi=311 proved_composite=311
+dk k=103 D=1460 dmax=20600 primes_in_window=289 admissible_d=96 check_pi=231 proved_composite=231
+dk k=104 D=832 dmax=20800 primes_in_window=296 admissible_d=98 check_pi=144 proved_composite=144
+dk k=105 D=1874 dmax=21000 primes_in_window=283 admissible_d=55 check_pi=286 proved_composite=286

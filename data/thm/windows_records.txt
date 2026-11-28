@@ -1,0 +1,9 @@
+windows n=556 w=512 d=44 s(w)=1 nu2(w)=9 shape_ok=1 windows=2 pairs_tested=44 goldbach_pairs_in_windows=0 least_prime_above_d=47 table_astar=47
+windows n=2618 w=2560 d=58 s(w)=2 nu2(w)=9 shape_ok=1 windows=4 pairs_tested=116 goldbach_pairs_in_windows=0 least_prime_above_d=59 table_astar=59
+windows n=2642 w=2560 d=82 s(w)=2 nu2(w)=9 shape_ok=1 windows=4 pairs_tested=164 goldbach_pairs_in_windows=0 least_prime_above_d=83 table_astar=83
+windows n=16502 w=16384 d=118 s(w)=1 nu2(w)=14 shape_ok=1 windows=2 pairs_tested=118 goldbach_pairs_in_windows=0 least_prime_above_d=127 table_astar=127
+windows n=786638 w=786432 d=206 s(w)=2 nu2(w)=18 shape_ok=1 windows=4 pairs_tested=412 goldbach_pairs_in_windows=0 least_prime_above_d=211 table_astar=211
+windows n=8388826 w=8388608 d=218 s(w)=1 nu2(w)=23 shape_ok=1 windows=2 pairs_tested=218 goldbach_pairs_in_windows=0 least_prime_above_d=223 table_astar=223
+windows n=16843016 w=16842752 d=264 s(w)=2 nu2(w)=16 shape_ok=1 windows=4 pairs_tested=528 goldbach_pairs_in_windows=0 least_prime_above_d=269 table_astar=269
+windows n=201326986 w=201326592 d=394 s(w)=2 nu2(w)=26 shape_ok=1 windows=4 pairs_tested=788 goldbach_pairs_in_windows=0 least_prime_above_d=397 table_astar=397
+windows n=17188266422 w=17188265984 d=438 s(w)=3 nu2(w)=13 shape_ok=1 windows=8 pairs_tested=1752 goldbach_pairs_in_windows=0 least_prime_above_d=439 table_astar=439

@@ -1,0 +1,6 @@
+# Pratt certificate: n = 2^59 + 998, a* = 1009, witness p = 2609, q = 576460752303421877
+# line format: N a q1 ... qk  (a^(N-1) = 1 mod N, a^((N-1)/qi) != 1, qi = all prime factors of N-1; primes < 1000000 by trial division)
+# prove 576460752303421877
+# prove 2609
+576460752303421877 2 2 11 47 53 663967 7921307
+7921307 2 2 31 127763

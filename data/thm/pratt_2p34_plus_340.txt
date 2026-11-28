@@ -1,0 +1,5 @@
+# Pratt certificate: n = 2^34 + 340, a* = 347, witness p = 2161, q = 17179867363
+# line format: N a q1 ... qk  (a^(N-1) = 1 mod N, a^((N-1)/qi) != 1, qi = all prime factors of N-1; primes < 1000000 by trial division)
+# prove 17179867363
+# prove 2161
+17179867363 2 2 3 7 401 145723
