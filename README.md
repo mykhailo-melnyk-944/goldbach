@@ -88,6 +88,7 @@ python -m ziglang cc -O2 -march=native -o bin/rscan.exe src/rscan.c
 |---|---|
 | `rscan hard N B T OUTLIST` | a\*(n) for every even 10 ≤ n ≤ N not covered by a = 3; counts of n ≤ X with a\*(n) > 3, ≥ 11 and ≥ B for X = 10^2, …, N; the records; writes `n a*` for every n with a\*(n) ≥ B to OUTLIST (T threads) |
 | `rscan mult X0 X1 COUNT SEED T` | for COUNT random even n in [X0, X1), which Goldbach pairs are covered by no vertex, with two heuristic models |
+| `rscan lemma X THETA T` | the counting lemma of Section 3 for H = X^THETA: the even n ≤ X with no Goldbach pair p ≤ H < q, the n for which Theorem A gives no vertex, and the bound π(H)·H |
 
 To recompute `data/hard101_6e10.txt`:
 
@@ -105,7 +106,8 @@ gives the 298 lines of the file with n ≤ 10^9.
 python -m pytest tests
 ```
 
-Tests that need `bin/astar` or `bin/thmcheck` are skipped if the program has not been built.
+Tests that need `bin/astar`, `bin/thmcheck` or `bin/rscan` are skipped if the program has not
+been built.
 
 ## Scripts and the note
 

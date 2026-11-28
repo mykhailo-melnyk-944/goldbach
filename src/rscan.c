@@ -16,6 +16,10 @@
  *       refined model (carry criterion: p submask of n - a iff (q - a) & p = 0): N(p, q) = #{t even,
  *       2 <= t <= q - 3, t & p = 0}, E2 = N(p, q) pi_odd(q - 1) / ((q - 3) / 2), sum exp(-E2);
  *       zeroN = number of pairs with N(p, q) = 0 (uncovered for a structural reason).
+ *   rscan lemma X THETA T
+ *       the counting lemma for even 10 <= n <= X and H = X^THETA: E1 = #{n without a Goldbach
+ *       pair p <= H < q}, bad = #{n with such pairs, in each of which q is the least prime of
+ *       its class mod 2^L(p)}, and the bound pi(H) * H for bad (see mode_lemma below).
  *
  * Memory: an odd-only bit sieve up to N (N/16 bytes; 3.75 GB for N = 6e10).
  * Build:  cc -O2 -march=native -o bin/rscan src/rscan.c -lm -lpthread   (Linux / macOS)
