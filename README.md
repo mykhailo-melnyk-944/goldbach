@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24638381.svg)](https://doi.org/10.5281/zenodo.24638381)
+
 # goldbach
 
 Code accompanying the note "Goldbach partitions and the Sierpiński triangle" (arXiv: coming soon).
@@ -165,6 +167,11 @@ Measured on a 4-core Intel i5-2500K (3.3 GHz) with 4 threads:
 | `data/astar_upto_1e8.bin` | 100 MB | `bin/astar scan 100000000 4 100000000 data/astar_upto_1e8.bin` (`src/analysis.py` does this itself if the file is missing) |
 | `data/G3_upto_1e6.csv` | 6.7 MB | written by `python src/analysis.py` |
 | `data/mult_early_1e6.txt` | 72 MB | `bin/astar mult full 10 1000000 1 > data/mult_early_1e6.txt` |
+
+## How to cite
+
+Melnyk, M. (2026). Goldbach partitions and the Sierpiński triangle. Zenodo.
+https://doi.org/10.5281/zenodo.24638381
 
 ## License
 
